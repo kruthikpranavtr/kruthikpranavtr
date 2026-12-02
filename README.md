@@ -1,147 +1,150 @@
 
-<!-- ========================================= -->
-<!-- KRUTHIK PRANAV TR - GITHUB PROFILE README -->
-<!-- THEME: BLACK + NEON CYAN -->
-<!-- ========================================= -->
+<!-- ============================================= -->
+<!-- KRUTHIK PRANAV TR | GITHUB PROFILE README     -->
+<!-- BLACK + NEON CYAN DEVELOPER THEME             -->
+<!-- ============================================= -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:001F29,50:003B4A,100:00FFFF&text=KRUTHIK%20PRANAV%20TR&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=AI%20%7C%20ML%20%7C%20DEVELOPER&descAlignY=58&descSize=18&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:001820,50:006B75,100:00FFFF&text=KRUTHIK%20PRANAV%20TR&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=AI%20%7C%20ML%20%7C%20DEVELOPER&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="Header"/>
 
 <br/>
 
-<img src="assets/profile.png" width="190" style="border-radius:50%;" alt="Kruthik Pranav TR"/>
+<img src="./abc.png" width="190" alt="Kruthik Pranav TR"/>
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=23&duration=3000&pause=1000&color=00FFFF&center=true&vCenter=true&width=650&lines=Hello%2C+I'm+Kruthik+Pranav+TR;Artificial+Intelligence+%26+Machine+Learning;Aspiring+AI%2FML+Engineer;Building+Ideas+Into+Reality;Code+%7C+Learn+%7C+Innovate" />
+<h2>Hey there! I'm Kruthik Pranav TR 👋</h2>
 
-<br/>
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=1000&color=00FFFF&center=true&vCenter=true&width=700&lines=Artificial+Intelligence+%26+Machine+Learning;Aspiring+AI%2FML+Engineer;Building+Innovative+Projects;Turning+Ideas+Into+Reality;Code+%7C+Learn+%7C+Innovate" alt="Typing SVG"/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=00FFFF)](https://github.com/kruthikpranavtr)
-[![Profile Views](https://komarev.com/ghpvc/?username=kruthikpranavtr&color=00FFFF&style=for-the-badge&label=PROFILE+VIEWS)](https://github.com/kruthikpranavtr)
+<br/><br/>
+
+<a href="https://github.com/kruthikpranavtr">
+<img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=00FFFF"/>
+</a>
+
+<img src="https://komarev.com/ghpvc/?username=kruthikpranavtr&style=for-the-badge&color=00FFFF&label=PROFILE+VIEWS" alt="Profile Views"/>
+
+<br/><br/>
+
+**AI/ML Student | Developer | Tech Enthusiast**
 
 </div>
 
 ---
 
-## <img src="https://img.shields.io/badge/-ABOUT%20ME-001F29?style=for-the-badge&logo=aboutdotme&logoColor=00FFFF"/> 
+## 👨‍💻 ABOUT ME
 
-```python
-class KruthikPranavTR:
+<img align="right" src="./abc.png" width="170" alt="Kruthik"/>
 
-    def __init__(self):
-        self.name = "Kruthik Pranav TR"
-        self.education = "B.Tech - Artificial Intelligence & ML"
-        self.college = "Sri Shakthi Institute of Engineering and Technology"
-        self.location = "Coimbatore, Tamil Nadu, India"
-        self.role = "Aspiring AI/ML Engineer"
+Hello! I'm **Kruthik Pranav TR**, a B.Tech Artificial Intelligence and Machine Learning student passionate about technology, innovation, and building real-world solutions.
 
-        self.languages = [
-            "Python",
-            "JavaScript",
-            "HTML",
-            "CSS",
-            "Java"
-        ]
+- 🎓 B.Tech Artificial Intelligence and Machine Learning
+- 🏫 Sri Shakthi Institute of Engineering and Technology
+- 📍 Coimbatore, Tamil Nadu, India
+- 💻 Aspiring AI/ML Engineer
+- 🤖 Interested in Artificial Intelligence and Machine Learning
+- 🚀 Building innovative software projects
+- 🌱 Continuously learning new technologies
 
-        self.interests = [
-            "Artificial Intelligence",
-            "Machine Learning",
-            "Web Development",
-            "Problem Solving",
-            "Building Innovative Projects"
-        ]
-
-    def say_hi(self):
-        print("Thanks for visiting my GitHub Profile!")
-
-me = KruthikPranavTR()
-me.say_hi()
-```
+<br clear="right"/>
 
 ---
 
-## <img src="https://img.shields.io/badge/-TECH%20STACK-001F29?style=for-the-badge&logo=databricks&logoColor=00FFFF"/>
+## 🛠️ TECH STACK
 
 ### Programming Languages
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=python,java,js,html,css&theme=dark" />
-</p>
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,java,js,html,css&theme=dark" alt="Programming Languages"/>
+
+</div>
 
 ### Frameworks & Libraries
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=react,bootstrap,nodejs,flask&theme=dark" />
-</p>
+<div align="center">
 
-### Database & Tools
+<img src="https://skillicons.dev/icons?i=react,bootstrap,nodejs,flask&theme=dark" alt="Frameworks"/>
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,git,github,vscode,linux&theme=dark" />
-</p>
+</div>
+
+### Database & Development Tools
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,git,github,vscode,linux&theme=dark" alt="Development Tools"/>
+
+</div>
 
 ### AI & Machine Learning
 
-<p align="center">
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=00FFFF"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=00FFFF"/>
-<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
-<img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black"/>
-</p>
+<div align="center">
+
+<img src="https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=00FFFF"/>
+<img src="https://img.shields.io/badge/NumPy-000000?style=for-the-badge&logo=numpy&logoColor=00FFFF"/>
+<img src="https://img.shields.io/badge/Pandas-000000?style=for-the-badge&logo=pandas&logoColor=00FFFF"/>
+<img src="https://img.shields.io/badge/Scikit--Learn-000000?style=for-the-badge&logo=scikitlearn&logoColor=00FFFF"/>
+<img src="https://img.shields.io/badge/Google_Colab-000000?style=for-the-badge&logo=googlecolab&logoColor=00FFFF"/>
+
+</div>
 
 ---
 
-## <img src="https://img.shields.io/badge/-FEATURED%20PROJECTS-001F29?style=for-the-badge&logo=github&logoColor=00FFFF"/>
+## 🚀 FEATURED PROJECTS
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🚀 MOAS
+<h3>🚀 MOAS</h3>
 
-**Intelligent Recruitment & Job Recommendation System**
+<b>Intelligent Recruitment & Job Recommendation System</b>
 
 - Machine Learning based recruitment.
 - Intelligent job recommendations.
 - Candidate-job matching.
+- Smart recruitment solutions.
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🗣️ Namma Kural
+<h3>🗣️ Namma Kural</h3>
 
-**Smart Digital Public Grievance System**
+<b>Smart Digital Public Grievance System</b>
 
 - Digital grievance submission.
 - Local problem resolution.
 - Smart complaint management.
+- Public problem tracking.
 
 </td>
 </tr>
 
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 💻 NEXORA
+<h3>💻 NEXORA</h3>
 
-**Smart Student Learning & Coding Platform**
+<b>Smart Student Learning & Coding Platform</b>
 
 - Student learning platform.
 - Coding-focused experience.
 - Smart educational solutions.
+- Interactive learning environment.
 
 </td>
-<td width="50%">
+<td width="50%" valign="top">
 
-### 🚗 RideSphere
+<h3>🚗 RideSphere</h3>
 
-**Ride Sharing Platform**
+<b>Ride Sharing Platform</b>
 
 - Ride sharing concept.
 - Smart transportation.
 - User-friendly platform.
+- Efficient ride management.
 
 </td>
 </tr>
@@ -149,13 +152,14 @@ me.say_hi()
 <tr>
 <td colspan="2" align="center">
 
-### 🤖 AI CLUB
+<h3>🤖 AI CLUB</h3>
 
-**College Artificial Intelligence Club Website**
+<b>College Artificial Intelligence Club Website</b>
 
 - AI Club website development.
 - Interactive achievements page.
 - Modern frontend experience.
+- Animated user interface.
 
 </td>
 </tr>
@@ -163,61 +167,81 @@ me.say_hi()
 
 ---
 
-## <img src="https://img.shields.io/badge/-ACHIEVEMENTS-001F29?style=for-the-badge&logo=target&logoColor=00FFFF"/>
+## 🏆 ACHIEVEMENTS & EXPERIENCE
 
-- 🏆 **4th Place** – KPRCAS TeachRaga Hackathon.
-- 🎯 **Event Organizer & Originator** – Sri Shakthi Hacktoberfest Hack Day, Coimbatore.
-- 📄 **Research Publication** – MOAS: An Intelligent Machine Learning-Based Recruitment and Job Recommendation System, accepted by IJRPR.
+- 🥇 **4th Place** – KPRCAS TeachRaga Hackathon.
+- 🎯 **Originator & Event Organizer** – Sri Shakthi Hacktoberfest Hack Day, Coimbatore.
+- 📄 **Research Publication** – MOAS: An Intelligent Machine Learning-Based Recruitment and Job Recommendation System, accepted for publication in IJRPR.
 
 ---
 
-## <img src="https://img.shields.io/badge/-GITHUB%20STATISTICS-001F29?style=for-the-badge&logo=github&logoColor=00FFFF"/>
+## 📄 RESEARCH & PUBLICATIONS
+
+### MOAS: An Intelligent Machine Learning-Based Recruitment and Job Recommendation System
+
+- Journal: International Journal of Research Publication and Reviews (IJRPR).
+- Publication status: Accepted.
+- Research area: Machine Learning, Recruitment and Recommendation Systems.
+
+---
+
+## 📊 GITHUB STATISTICS
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=kruthikpranavtr&show_icons=true&hide_border=true&bg_color=050505&title_color=00FFFF&icon_color=00FFFF&text_color=FFFFFF&ring_color=00FFFF&include_all_commits=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=kruthikpranavtr&show_icons=true&hide_border=true&bg_color=050505&title_color=00FFFF&icon_color=00FFFF&text_color=FFFFFF&include_all_commits=true" alt="GitHub Stats"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kruthikpranavtr&layout=compact&hide_border=true&bg_color=050505&title_color=00FFFF&text_color=FFFFFF" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kruthikpranavtr&layout=compact&hide_border=true&bg_color=050505&title_color=00FFFF&text_color=FFFFFF" alt="Top Languages"/>
 
 <br/><br/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=kruthikpranavtr&theme=dark&hide_border=true&background=050505&ring=00FFFF&fire=00FFFF&currStreakLabel=00FFFF&sideLabels=00FFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=888888"/>
+<img width="75%" src="https://streak-stats.demolab.com?user=kruthikpranavtr&theme=dark&hide_border=true&background=050505&ring=00FFFF&fire=00FFFF&currStreakLabel=00FFFF&sideLabels=00FFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=888888" alt="GitHub Streak"/>
 
 </div>
 
 ---
 
-## <img src="https://img.shields.io/badge/-CONTRIBUTION%20ACTIVITY-001F29?style=for-the-badge&logo=githubactions&logoColor=00FFFF"/>
+## 📈 CONTRIBUTION ACTIVITY
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=kruthikpranavtr&bg_color=050505&color=00FFFF&line=00FFFF&point=FFFFFF&area=true&area_color=003B4A&hide_border=true" width="100%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=kruthikpranavtr&bg_color=050505&color=00FFFF&line=00FFFF&point=FFFFFF&area=true&area_color=003B4A&hide_border=true" width="100%" alt="Contribution Activity"/>
 
 </div>
 
 ---
 
-## <img src="https://img.shields.io/badge/-CONTRIBUTION%20SNAKE-001F29?style=for-the-badge&logo=github&logoColor=00FFFF"/>
+## 🐍 CONTRIBUTION SNAKE
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/kruthikpranavtr/kruthikpranavtr/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake"/>
+<img src="https://raw.githubusercontent.com/kruthikpranavtr/kruthikpranavtr/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake"/>
 
 </div>
 
 ---
 
-## <img src="https://img.shields.io/badge/-CURRENTLY%20EXPLORING-001F29?style=for-the-badge&logo=googlecolab&logoColor=00FFFF"/>
+## 🌱 CURRENTLY EXPLORING
 
-- Artificial Intelligence & Machine Learning
-- Generative AI and Foundation Models
-- Semantic Search and Vector Databases
-- Full Stack Web Development
-- Intelligent Recommendation Systems
+<div align="center">
+
+<img src="https://img.shields.io/badge/Artificial%20Intelligence-000000?style=for-the-badge&logo=openai&logoColor=00FFFF"/>
+<img src="https://img.shields.io/badge/Machine%20Learning-000000?style=for-the-badge&logo=scikitlearn&logoColor=00FFFF"/>
+<img src="https://img.shields.io/badge/Generative%20AI-000000?style=for-the-badge&logo=google&logoColor=00FFFF"/>
+<img src="https://img.shields.io/badge/Full%20Stack%20Development-000000?style=for-the-badge&logo=react&logoColor=00FFFF"/>
+<img src="https://img.shields.io/badge/Vector%20Databases-000000?style=for-the-badge&logo=databricks&logoColor=00FFFF"/>
+
+</div>
+
+- Artificial Intelligence and Machine Learning.
+- Generative AI and Foundation Models.
+- Semantic Search and Vector Databases.
+- Full Stack Web Development.
+- Intelligent Recommendation Systems.
 
 ---
 
-## <img src="https://img.shields.io/badge/-LET'S%20CONNECT-001F29?style=for-the-badge&logo=linktree&logoColor=00FFFF"/>
+## 🤝 LET'S CONNECT
 
 <div align="center">
 
@@ -231,8 +255,16 @@ me.say_hi()
 
 <br/><br/>
 
-**"Dream Big. Build Smart. Innovate Always."**
+**💬 Always interested in learning, collaborating and building something innovative!**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00FFFF,50:003B4A,100:001F29&height=120&section=footer"/>
+<br/>
+
+### "Dream Big. Build Smart. Innovate Always."
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00FFFF,50:006B75,100:001820&height=130&section=footer" width="100%" alt="Footer"/>
 
 </div>
+
+<!-- END OF README -->
