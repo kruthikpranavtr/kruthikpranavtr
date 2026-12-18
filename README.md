@@ -58,22 +58,7 @@
 
 <br/>
 
-<!-- ============================ 05 GALLERY ============================ -->
-
-<img src="./.github/readme/h-gallery.svg" width="100%" alt="open ~/gallery"/>
-
-<p align="center">
-  <img src="./.github/readme/gallery-strip.svg" width="100%" alt=""/>
-  <img src="./profile-thinking.webp" width="24%" alt="Kruthik - thinking"/>
-  <img src="./profile-camera.webp" width="24%" alt="Kruthik - with camera"/>
-  <img src="./profile-hoodie.webp" width="24%" alt="Kruthik - hoodie"/>
-  <img src="./profile-sunglasses.webp" width="24%" alt="Kruthik - sunglasses"/>
-  <img src="./.github/readme/gallery-strip.svg" width="100%" alt=""/>
-</p>
-
-<br/>
-
-<!-- ============================ 06 GITHUB STATS ============================ -->
+<!-- ============================ 05 GITHUB STATS ============================ -->
 
 <img src="./.github/readme/h-stats.svg" width="100%" alt="git stats --live"/>
 
@@ -85,7 +70,7 @@
 
 <br/>
 
-<!-- ============================ 07 ACTIVITY ============================ -->
+<!-- ============================ 06 ACTIVITY ============================ -->
 
 <img src="./.github/readme/h-activity.svg" width="100%" alt="git log --graph --activity"/>
 
