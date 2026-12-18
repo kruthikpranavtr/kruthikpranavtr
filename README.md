@@ -117,9 +117,7 @@
 <img src="./.github/readme/h-activity.svg" width="100%" alt="git log --graph --activity"/>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/kruthikpranavtr/kruthikpranavtr/output/activity-graph.svg" width="100%" alt="Contribution activity graph of kruthikpranavtr"/>
-  <img src="https://raw.githubusercontent.com/kruthikpranavtr/kruthikpranavtr/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution snake animation"/>
-  <img src="https://raw.githubusercontent.com/kruthikpranavtr/kruthikpranavtr/output/trophies.svg" width="100%" alt="GitHub profile trophies of kruthikpranavtr"/>
+  <img src="https://ghchart.rshah.org/ff6a00/kruthikpranavtr" width="100%" alt="Contribution heatmap of kruthikpranavtr"/>
 </p>
 
 <br/>
