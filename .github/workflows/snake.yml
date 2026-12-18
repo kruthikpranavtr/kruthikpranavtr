@@ -1,0 +1,56 @@
+name: Generate Contribution Snake
+
+on:
+  schedule:
+    - cron: "0 0 * * *" # every day at 00:00 UTC
+  workflow_dispatch: # run manually from the Actions tab
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/snake.yml"
+      - ".github/scripts/profile_cards.py"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: snake
+  cancel-in-progress: true
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      # Self-hosted cards from live GitHub data: activity-graph.svg and trophies.svg
+      - name: Generate activity graph and trophies
+        run: python3 .github/scripts/profile_cards.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PROFILE_LOGIN: kruthikpranavtr
+          OUT_DIR: dist
+
+      # Builds the snake from the contribution graph of kruthikpranavtr.
+      # The dark file keeps the name the README already points to,
+      # recoloured to the orange / deep-red theme.
+      - name: Generate snake SVGs
+        uses: Platane/snk@v3
+        with:
+          github_user_name: kruthikpranavtr
+          outputs: |
+            dist/github-contribution-grid-snake.svg
+            dist/github-contribution-grid-snake-dark.svg?color_snake=#e11d0f&color_dots=#161616,#4a1f0a,#8f3a0b,#d4540f,#ff7a1a
+
+      # Publishes everything in dist/ to the `output` branch (the README loads it from there).
+      - name: Push to output branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
