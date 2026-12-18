@@ -27,32 +27,42 @@
   <img src="./.github/readme/stack-programming.svg" width="100%" alt="Programming"/>
   <br/>
   <img src="https://skillicons.dev/icons?i=python,java,js,rust&theme=dark" alt="Python, Java, JavaScript, Rust"/>
+  <br/>
+  <img src="./.github/readme/flow.svg" width="100%" alt=""/>
 </p>
 
 <p align="center">
   <img src="./.github/readme/stack-aiml.svg" width="100%" alt="AI / ML"/>
   <br/>
-  <img src="./.github/readme/chips-aiml.svg" width="100%" alt="Machine Learning, Generative AI"/>
+  <img src="./.github/readme/chips-aiml.svg" width="100%" alt="Machine Learning, Generative AI, NumPy, Pandas"/>
   <br/>
-  <img src="https://skillicons.dev/icons?i=numpy,pandas,sklearn,tensorflow,pytorch&theme=dark" alt="NumPy, Pandas, Scikit-learn, TensorFlow, PyTorch"/>
+  <img src="https://skillicons.dev/icons?i=sklearn,tensorflow,pytorch&theme=dark" alt="Scikit-learn, TensorFlow, PyTorch"/>
+  <br/>
+  <img src="./.github/readme/flow.svg" width="100%" alt=""/>
 </p>
 
 <p align="center">
   <img src="./.github/readme/stack-web.svg" width="100%" alt="Web"/>
   <br/>
   <img src="https://skillicons.dev/icons?i=html,css,react,nodejs,bootstrap,flask&theme=dark" alt="HTML, CSS, React, Node.js, Bootstrap, Flask"/>
+  <br/>
+  <img src="./.github/readme/flow.svg" width="100%" alt=""/>
 </p>
 
 <p align="center">
   <img src="./.github/readme/stack-database.svg" width="100%" alt="Database"/>
   <br/>
   <img src="https://skillicons.dev/icons?i=mongodb,mysql,supabase&theme=dark" alt="MongoDB, MySQL, Supabase"/>
+  <br/>
+  <img src="./.github/readme/flow.svg" width="100%" alt=""/>
 </p>
 
 <p align="center">
   <img src="./.github/readme/stack-tools.svg" width="100%" alt="Tools"/>
   <br/>
   <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Git, GitHub, VS Code"/>
+  <br/>
+  <img src="./.github/readme/flow.svg" width="100%" alt=""/>
 </p>
 
 <br/>
