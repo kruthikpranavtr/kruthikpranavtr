@@ -36,8 +36,8 @@
 
 <p align="center">
   <img src="./.github/readme/p-arise.svg" width="49%" alt="ARISE AI - personal desktop AI assistant. Rust, Tauri 2, React, voice interaction, system monitoring and automation."/>
-  <img src="./.github/readme/p-moas.svg" width="49%" alt="MOAS - Intelligent Machine Learning-Based Recruitment and Job Recommendation System."/>
-  <img src="./.github/readme/p-aiclub.svg" width="49%" alt="AI CLUB - AI Club management platform with database integration."/>
+  <a href="https://github.com/kruthikpranavtr/MOAS_NEW"><img src="./.github/readme/p-moas.svg" width="49%" alt="MOAS - Intelligent Machine Learning-Based Recruitment and Job Recommendation System."/></a>
+  <a href="https://github.com/kruthikpranavtr/DRAFT_AI_CLUB_WEBSITE"><img src="./.github/readme/p-aiclub.svg" width="49%" alt="AI CLUB - AI Club management platform with database integration."/></a>
   <img src="./.github/readme/p-kural.svg" width="49%" alt="NAMMA KURAL - AI-focused language and communication project."/>
   <img src="./.github/readme/p-nexora.svg" width="49%" alt="NEXORA - additional software project exploration."/>
   <img src="./.github/readme/p-ridesphere.svg" width="49%" alt="RIDESPHERE - additional software project exploration."/>
