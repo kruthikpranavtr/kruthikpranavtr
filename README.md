@@ -4,6 +4,11 @@
   <img src="./.github/readme/hero.svg" width="100%" alt="Kruthik Pranav T R - AI & Machine Learning Student | Aspiring AI/ML Engineer - Coimbatore, Tamil Nadu, India"/>
 </a>
 
+<p>
+  <a href="https://kruthik-portfolio-eight.vercel.app/"><b>Kruthik Pranav T R - Portfolio Website</b></a> &nbsp;|&nbsp;
+  <a href="https://www.linkedin.com/in/kruthikpranav-tr-96a3a3423">LinkedIn</a>
+</p>
+
 </div>
 
 <br/>
