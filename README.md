@@ -71,8 +71,8 @@
 <img src="./.github/readme/blue/h-stats.svg" width="100%" alt="git stats --live"/>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=kruthikpranavtr&show_icons=true&hide_border=false&border_color=08182b&bg_color=0e0e0f&title_color=2f8cff&text_color=f2f2f2&icon_color=2f8cff&ring_color=1f5fff&rank_icon=github&border_radius=14" width="49%" alt="GitHub stats for kruthikpranavtr"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kruthikpranavtr&layout=compact&langs_count=8&hide_border=false&border_color=08182b&bg_color=0e0e0f&title_color=2f8cff&text_color=f2f2f2&border_radius=14" width="49%" alt="Most used languages of kruthikpranavtr"/>
+  <img src="https://raw.githubusercontent.com/kruthikpranavtr/kruthikpranavtr/output/stats.svg" width="49%" alt="GitHub stats for kruthikpranavtr"/>
+  <img src="https://raw.githubusercontent.com/kruthikpranavtr/kruthikpranavtr/output/languages.svg" width="49%" alt="Most used languages of kruthikpranavtr"/>
   <img src="https://streak-stats.demolab.com/?user=kruthikpranavtr&background=0E0E0F&border=08182b&stroke=08182b&ring=2f8cff&fire=1f5fff&currStreakNum=FFFFFF&currStreakLabel=2f8cff&sideNums=FFFFFF&sideLabels=9A9A9A&dates=9A9A9A&border_radius=14" width="75%" alt="Contribution streak of kruthikpranavtr"/>
 </p>
 
