@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://github.com/kruthikpranavtr">
-  <img src="./.github/readme/hero.svg" width="100%" alt="Kruthik Pranav T R - AI & Machine Learning Student | Aspiring AI/ML Engineer - Coimbatore, Tamil Nadu, India"/>
+  <img src="./.github/readme/blue/hero.svg" width="100%" alt="Kruthik Pranav T R - AI & Machine Learning Student | Aspiring AI/ML Engineer - Coimbatore, Tamil Nadu, India"/>
 </a>
 
 <p>
@@ -15,60 +15,60 @@
 
 <!-- ============================ 01 ABOUT ============================ -->
 
-<img src="./.github/readme/h-about.svg" width="100%" alt="cat about.md"/>
+<img src="./.github/readme/blue/h-about.svg" width="100%" alt="cat about.md"/>
 
 <p align="center">
-  <img src="./.github/readme/about-terminal.svg" width="49%" alt="Terminal: B.Tech Artificial Intelligence and Machine Learning. Interested in AI, ML, Generative AI and LLMs. Exploring AI Agents, MCP, RAG and Prompt Engineering. Interested in Rust and modern software engineering."/>
-  <img src="./.github/readme/about-json.svg" width="49%" alt="profile.json: Kruthik Pranav T R, B.Tech AI and ML, Coimbatore. Interests: AI, ML, Generative AI, LLMs. Exploring: AI Agents, MCP, RAG, Prompt Engineering. Also into Rust and modern software engineering."/>
+  <img src="./.github/readme/blue/about-terminal.svg" width="49%" alt="Terminal: B.Tech Artificial Intelligence and Machine Learning. Interested in AI, ML, Generative AI and LLMs. Exploring AI Agents, MCP, RAG and Prompt Engineering. Interested in Rust and modern software engineering."/>
+  <img src="./.github/readme/blue/about-json.svg" width="49%" alt="profile.json: Kruthik Pranav T R, B.Tech AI and ML, Coimbatore. Interests: AI, ML, Generative AI, LLMs. Exploring: AI Agents, MCP, RAG, Prompt Engineering. Also into Rust and modern software engineering."/>
 </p>
 
 <br/>
 
 <!-- ============================ 02 TECH STACK ============================ -->
 
-<img src="./.github/readme/h-stack.svg" width="100%" alt="ls ~/tech-stack"/>
+<img src="./.github/readme/blue/h-stack.svg" width="100%" alt="ls ~/tech-stack"/>
 
 <p align="center">
-  <img src="./.github/readme/marquee-1.svg" width="100%" alt="Programming: Python, Java, JavaScript, Rust. Web: HTML, CSS, React, Node.js, Bootstrap, Flask. Database: MongoDB, MySQL, Supabase."/>
-  <img src="./.github/readme/marquee-2.svg" width="100%" alt="AI / ML: Machine Learning, Generative AI, NumPy, Pandas, Scikit-learn, TensorFlow, PyTorch. Tools: Git, GitHub, VS Code."/>
+  <img src="./.github/readme/blue/marquee-1.svg" width="100%" alt="Programming: Python, Java, JavaScript, Rust. Web: HTML, CSS, React, Node.js, Bootstrap, Flask. Database: MongoDB, MySQL, Supabase."/>
+  <img src="./.github/readme/blue/marquee-2.svg" width="100%" alt="AI / ML: Machine Learning, Generative AI, NumPy, Pandas, Scikit-learn, TensorFlow, PyTorch. Tools: Git, GitHub, VS Code."/>
 </p>
 
 <br/>
 
 <!-- ============================ 03 PROJECTS ============================ -->
 
-<img src="./.github/readme/h-projects.svg" width="100%" alt="ls ~/projects"/>
+<img src="./.github/readme/blue/h-projects.svg" width="100%" alt="ls ~/projects"/>
 
 <p align="center">
-  <img src="./.github/readme/p-arise.svg" width="49%" alt="ARISE AI - personal desktop AI assistant built with Rust, Tauri 2 and React."/>
-  <a href="https://github.com/kruthikpranavtr/MOAS_NEW"><img src="./.github/readme/p-moas.svg" width="49%" alt="MOAS - machine learning based recruitment and job recommendation system."/></a>
-  <a href="https://github.com/kruthikpranavtr/leo-ai"><img src="./.github/readme/p-leo.svg" width="49%" alt="LEO AI - AI voice and text assistant powered by the Gemini API."/></a>
-  <a href="https://github.com/kruthikpranavtr/DRAFT_AI_CLUB_WEBSITE"><img src="./.github/readme/p-aiclub.svg" width="49%" alt="AI CLUB - AI Club management platform with database integration."/></a>
-  <img src="./.github/readme/p-kural.svg" width="49%" alt="NAMMA KURAL - AI-based smart public grievance management system."/>
-  <a href="https://github.com/kruthikpranavtr/nexora"><img src="./.github/readme/p-nexora.svg" width="49%" alt="NEXORA - student learning and coding platform with quizzes, mock tests and a RAG tutor."/></a>
-  <a href="https://github.com/kruthikpranavtr/ridesphere"><img src="./.github/readme/p-ridesphere.svg" width="49%" alt="RIDESPHERE - ride-sharing platform."/></a>
-  <a href="https://github.com/kruthikpranavtr/ipl-auction-simulator"><img src="./.github/readme/p-ipl.svg" width="49%" alt="IPL Auction Simulator - real-time cricket player auction game."/></a>
-  <a href="https://github.com/kruthikpranavtr/Automated-answer-script-evaluation/tree/complete-evaluation"><img src="./.github/readme/p-answers.svg" width="49%" alt="Automated Answer Script Evaluation - OCR based marking suggestions."/></a>
+  <img src="./.github/readme/blue/p-arise.svg" width="49%" alt="ARISE AI - personal desktop AI assistant built with Rust, Tauri 2 and React."/>
+  <a href="https://github.com/kruthikpranavtr/MOAS_NEW"><img src="./.github/readme/blue/p-moas.svg" width="49%" alt="MOAS - machine learning based recruitment and job recommendation system."/></a>
+  <a href="https://github.com/kruthikpranavtr/leo-ai"><img src="./.github/readme/blue/p-leo.svg" width="49%" alt="LEO AI - AI voice and text assistant powered by the Gemini API."/></a>
+  <a href="https://github.com/kruthikpranavtr/DRAFT_AI_CLUB_WEBSITE"><img src="./.github/readme/blue/p-aiclub.svg" width="49%" alt="AI CLUB - AI Club management platform with database integration."/></a>
+  <img src="./.github/readme/blue/p-kural.svg" width="49%" alt="NAMMA KURAL - AI-based smart public grievance management system."/>
+  <a href="https://github.com/kruthikpranavtr/nexora"><img src="./.github/readme/blue/p-nexora.svg" width="49%" alt="NEXORA - student learning and coding platform with quizzes, mock tests and a RAG tutor."/></a>
+  <a href="https://github.com/kruthikpranavtr/ridesphere"><img src="./.github/readme/blue/p-ridesphere.svg" width="49%" alt="RIDESPHERE - ride-sharing platform."/></a>
+  <a href="https://github.com/kruthikpranavtr/ipl-auction-simulator"><img src="./.github/readme/blue/p-ipl.svg" width="49%" alt="IPL Auction Simulator - real-time cricket player auction game."/></a>
+  <a href="https://github.com/kruthikpranavtr/Automated-answer-script-evaluation/tree/complete-evaluation"><img src="./.github/readme/blue/p-answers.svg" width="49%" alt="Automated Answer Script Evaluation - OCR based marking suggestions."/></a>
 </p>
 
 <br/>
 
 <!-- ============================ 04 ACHIEVEMENTS ============================ -->
 
-<img src="./.github/readme/h-achievements.svg" width="100%" alt="cat achievements.log"/>
+<img src="./.github/readme/blue/h-achievements.svg" width="100%" alt="cat achievements.log"/>
 
 <p align="center">
-  <img src="./.github/readme/a-teachraga.svg" width="32.5%" alt="4th Place - KPRCAS TeachRaga Hackathon"/>
-  <img src="./.github/readme/a-avengers.svg" width="32.5%" alt="4th Place - Avengers Hackathon, KPR College"/>
-  <img src="./.github/readme/a-erode.svg" width="32.5%" alt="4th Place - Erode Sengunthar Engineering College Hackathon"/>
-  <img src="./.github/readme/a-publication.svg" width="100%" alt="Research publication - MOAS: Intelligent Machine Learning-Based Recruitment and Job Recommendation System, IJRPR"/>
+  <img src="./.github/readme/blue/a-teachraga.svg" width="32.5%" alt="4th Place - KPRCAS TeachRaga Hackathon"/>
+  <img src="./.github/readme/blue/a-avengers.svg" width="32.5%" alt="4th Place - Avengers Hackathon, KPR College"/>
+  <img src="./.github/readme/blue/a-erode.svg" width="32.5%" alt="4th Place - Erode Sengunthar Engineering College Hackathon"/>
+  <img src="./.github/readme/blue/a-publication.svg" width="100%" alt="Research publication - MOAS: Intelligent Machine Learning-Based Recruitment and Job Recommendation System, IJRPR"/>
 </p>
 
 <br/>
 
 <!-- ============================ 05 GITHUB STATS ============================ -->
 
-<img src="./.github/readme/h-stats.svg" width="100%" alt="git stats --live"/>
+<img src="./.github/readme/blue/h-stats.svg" width="100%" alt="git stats --live"/>
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=kruthikpranavtr&show_icons=true&hide_border=false&border_color=08182b&bg_color=0e0e0f&title_color=2f8cff&text_color=f2f2f2&icon_color=2f8cff&ring_color=1f5fff&rank_icon=github&border_radius=14" width="49%" alt="GitHub stats for kruthikpranavtr"/>
@@ -80,7 +80,7 @@
 
 <!-- ============================ 06 ACTIVITY ============================ -->
 
-<img src="./.github/readme/h-activity.svg" width="100%" alt="git log --graph --activity"/>
+<img src="./.github/readme/blue/h-activity.svg" width="100%" alt="git log --graph --activity"/>
 
 <p align="center">
   <img src="https://ghchart.rshah.org/2f8cff/kruthikpranavtr" width="100%" alt="Contribution heatmap of kruthikpranavtr"/>
@@ -88,4 +88,4 @@
 
 <br/>
 
-<img src="./.github/readme/footer.svg" width="100%" alt="Dream big. Build smart. Keep learning."/>
+<img src="./.github/readme/blue/footer.svg" width="100%" alt="Dream big. Build smart. Keep learning."/>
