@@ -5,69 +5,90 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Snake - Kruthik Pranav T R</title>
 <style>
-  body{margin:0;background:#0d1117;color:#f2f2f2;font-family:Consolas,'DejaVu Sans Mono',monospace;display:flex;flex-direction:column;align-items:center;gap:12px;padding:16px}
-  h1{margin:0;color:#2f8cff;letter-spacing:4px}
-  #bar{display:flex;gap:28px;font-size:18px}
-  b{color:#58a6ff}
-  canvas{background:#0e0e0f;border:2px solid #2f8cff;border-radius:10px;width:min(92vw,62vh,480px);touch-action:none}
-  button{background:#0e0e0f;color:#58a6ff;border:1px solid #2f8cff;border-radius:6px;font:inherit;font-size:18px;padding:10px 18px;cursor:pointer}
-  #pad{display:grid;grid-template-columns:repeat(3,64px);gap:6px}
-  #pad button{padding:10px 0}
-  p{margin:0;color:#9a9a9a;font-size:13px;text-align:center}
-  a{color:#58a6ff}
+  html,body{margin:0;background:#000;color:#9b9b9b;font:15px system-ui,'Segoe UI',sans-serif}
+  main{width:min(96vw,680px,104vh);margin:0 auto;padding:18px 0}
+  header{display:flex;justify-content:space-between;padding:0 10px}
+  b{color:#0d8bff}
+  canvas{display:block;width:100%;aspect-ratio:17/13;touch-action:none}
+  p{text-align:center;font-size:13px}
+  a{color:#0d8bff}
 </style>
 </head>
 <body>
-<h1>SNAKE</h1>
-<div id="bar"><span>Score <b id="score">0</b></span><span>Best <b id="best">0</b></span></div>
-<canvas id="c" width="480" height="480" aria-label="Snake game board"></canvas>
-<button id="go">Start</button>
-<div id="pad">
-  <span></span><button data-d="up" aria-label="Up">&#9650;</button><span></span>
-  <button data-d="left" aria-label="Left">&#9664;</button><button data-d="down" aria-label="Down">&#9660;</button><button data-d="right" aria-label="Right">&#9654;</button>
-</div>
-<p>Arrow keys or WASD to move, Space to pause. On a phone, swipe or use the buttons.</p>
-<p><a href="https://github.com/kruthikpranavtr">Back to my GitHub profile</a></p>
+<main>
+  <header><span id="status" aria-live="polite">Watching. Press an arrow key or swipe to play</span><span>Score <b id="score">0</b> &middot; Best <b id="best">0</b></span></header>
+  <canvas id="c" aria-label="Snake game board"></canvas>
+  <p>Arrow keys or WASD, swipe on a phone. Space pauses. The edges wrap around.</p>
+  <p><a href="https://github.com/kruthikpranavtr">Back to my GitHub profile</a></p>
+</main>
 <script>
-const N=20,S=24,D={up:[0,-1],down:[0,1],left:[-1,0],right:[1,0]};
-const ctx=document.getElementById('c').getContext('2d'),go=document.getElementById('go');
-const $=id=>document.getElementById(id);
-let snake,dir,queue,food,score,best=0,timer=null,state='ready';
+const W=17,H=13,U=40,D={up:[0,-1],down:[0,1],left:[-1,0],right:[1,0]};
+const c=document.getElementById('c'),ctx=c.getContext('2d'),$=id=>document.getElementById(id);
+c.width=W*U*2;c.height=H*U*2;ctx.scale(2,2);
+let snake,prev,dir,queue,food,score,best=0,auto=true,paused=false,over=false,acc=0,last=0;
 try{best=+localStorage.getItem('snakeBest')||0}catch(e){}
-function reset(){snake=[[9,10],[8,10],[7,10]];dir=D.right;queue=[];score=0;place();draw()}
-function place(){const free=[];for(let x=0;x<N;x++)for(let y=0;y<N;y++)if(!snake.some(p=>p[0]==x&&p[1]==y))free.push([x,y]);food=free[Math.random()*free.length|0]}
-function turn(name){const d=D[name];if(state!=='running')start();const last=queue[queue.length-1]||dir;if(queue.length<2&&d[0]!==-last[0]&&d[1]!==-last[1])queue.push(d)}
-function start(){if(state==='over'||state==='won')reset();state='running';go.textContent='Pause';loop()}
-function pause(){state='paused';clearTimeout(timer);go.textContent='Resume';draw()}
-function loop(){clearTimeout(timer);timer=setTimeout(()=>{step();if(state==='running')loop()},Math.max(70,150-score*3))}
-function step(){
-  dir=queue.shift()||dir;
-  const h=[snake[0][0]+dir[0],snake[0][1]+dir[1]],eat=food&&h[0]==food[0]&&h[1]==food[1];
-  const body=eat?snake:snake.slice(0,-1);
-  if(h[0]<0||h[1]<0||h[0]>=N||h[1]>=N||body.some(p=>p[0]==h[0]&&p[1]==h[1]))return end('over');
-  snake.unshift(h);
-  if(eat){score++;if(score>best){best=score;try{localStorage.setItem('snakeBest',best)}catch(e){}}if(snake.length===N*N){food=null;return end('won')}place()}else snake.pop();
-  draw();
+const same=(a,b)=>a[0]===b[0]&&a[1]===b[1];
+const next=(p,d)=>[(p[0]+d[0]+W)%W,(p[1]+d[1]+H)%H];
+function reset(){snake=[[6,7],[5,7],[4,7],[3,7],[2,7]];prev=snake;dir=D.right;queue=[];score=0;over=false;place()}
+function place(){const free=[];for(let x=0;x<W;x++)for(let y=0;y<H;y++)if(!snake.some(p=>same(p,[x,y])))free.push([x,y]);food=free[Math.random()*free.length|0]}
+function think(){
+  const dist=(a,b,n)=>Math.min(Math.abs(a-b),n-Math.abs(a-b));
+  const ok=Object.values(D).filter(d=>d[0]!==-dir[0]||d[1]!==-dir[1]).filter(d=>!snake.slice(0,-1).some(p=>same(p,next(snake[0],d))));
+  const cost=d=>{const n=next(snake[0],d);return dist(n[0],food[0],W)+dist(n[1],food[1],H)-(d===dir?.1:0)};
+  return ok.sort((a,b)=>cost(a)-cost(b))[0]||dir;
 }
-function end(s){state=s;go.textContent='Play again';draw()}
-function cell(x,y,c){ctx.fillStyle=c;ctx.beginPath();ctx.roundRect?ctx.roundRect(x*S+2,y*S+2,S-4,S-4,5):ctx.rect(x*S+2,y*S+2,S-4,S-4);ctx.fill()}
-function draw(){
-  ctx.clearRect(0,0,480,480);
-  snake.forEach((p,i)=>cell(p[0],p[1],i?'#2f8cff':'#8cc8ff'));
-  if(food)cell(food[0],food[1],'#ffffff');
+function step(){
+  dir=auto?think():queue.shift()||dir;
+  const h=next(snake[0],dir),eat=food&&same(h,food);
+  if((eat?snake:snake.slice(0,-1)).some(p=>same(p,h))){
+    if(auto){reset();return}
+    over=true;prev=snake;$('status').textContent='Game over. Press a key or swipe to play again';return;
+  }
+  prev=snake;snake=[h,...(eat?snake:snake.slice(0,-1))];
+  if(eat){
+    if(!auto){score++;if(score>best){best=score;try{localStorage.setItem('snakeBest',best)}catch(e){}}}
+    if((auto&&snake.length>18)||snake.length===W*H){reset();return}
+    place();
+  }
+}
+function play(){auto=false;paused=false;reset();$('status').textContent='Playing'}
+function turn(name){
+  if(auto||over)play();
+  if(paused){paused=false;$('status').textContent='Playing'}
+  const d=D[name],l=queue[queue.length-1]||dir;
+  if(queue.length<2&&(d[0]!==-l[0]||d[1]!==-l[1]))queue.push(d);
+}
+function dot(x,y,r,a){ctx.globalAlpha=a;ctx.fillStyle='#0d8bff';ctx.beginPath();ctx.arc(x,y,r,0,7);ctx.fill();ctx.globalAlpha=1}
+function draw(t){
+  ctx.clearRect(0,0,W*U,H*U);
+  ctx.fillStyle='#2a2a2a';
+  for(let x=0;x<W;x++)for(let y=0;y<H;y++){ctx.beginPath();ctx.arc((x+.5)*U,(y+.5)*U,2,0,7);ctx.fill()}
+  if(food)dot((food[0]+.5)*U,(food[1]+.5)*U,13+Math.sin(last/250)*1.2,1);
+  for(let i=snake.length-1;i>=0;i--){
+    const to=snake[i],from=prev[i]||prev[prev.length-1];
+    let dx=to[0]-from[0],dy=to[1]-from[1];
+    if(Math.abs(dx)>1)dx=-Math.sign(dx);if(Math.abs(dy)>1)dy=-Math.sign(dy);
+    const x=(to[0]-dx*(1-t)+.5)*U,y=(to[1]-dy*(1-t)+.5)*U,k=i/snake.length;
+    const r=i?13.5-8*k*k:17,a=1-.45*k;
+    for(const ox of [-W*U,0,W*U])for(const oy of [-H*U,0,H*U]){
+      dot(x+ox,y+oy,r,a);
+      if(!i){ctx.fillStyle='#000';for(const s of [-1,1]){ctx.beginPath();ctx.arc(x+ox+dir[0]*6-dir[1]*5*s,y+oy+dir[1]*6+dir[0]*5*s,2.6,0,7);ctx.fill()}}
+    }
+  }
   $('score').textContent=score;$('best').textContent=best;
-  const msg={over:'Game over',won:'You win!',paused:'Paused'}[state];
-  if(msg){ctx.fillStyle='rgba(13,17,23,.75)';ctx.fillRect(0,190,480,100);ctx.fillStyle='#58a6ff';ctx.font='bold 36px monospace';ctx.textAlign='center';ctx.fillText(msg,240,252)}
+}
+function frame(now){
+  const ms=auto?130:Math.max(75,150-score*3);
+  if(!paused&&!over){acc+=Math.min(now-last,100);if(acc>=ms){acc-=ms;step()}}
+  last=now;draw(over?1:Math.min(acc/ms,1));requestAnimationFrame(frame);
 }
 const KEYS={arrowup:'up',w:'up',arrowdown:'down',s:'down',arrowleft:'left',a:'left',arrowright:'right',d:'right'};
-addEventListener('keydown',e=>{const k=e.key.toLowerCase();if(KEYS[k]){e.preventDefault();turn(KEYS[k])}else if(k===' '){e.preventDefault();state==='running'?pause():start()}});
-go.onclick=()=>{state==='running'?pause():start();go.blur()};
-document.querySelectorAll('[data-d]').forEach(b=>b.onclick=()=>{turn(b.dataset.d);b.blur()});
-let t0;const c=$('c');
-c.addEventListener('pointerdown',e=>t0=[e.clientX,e.clientY]);
-c.addEventListener('pointerup',e=>{if(!t0)return;const x=e.clientX-t0[0],y=e.clientY-t0[1];if(Math.max(Math.abs(x),Math.abs(y))>20)turn(Math.abs(x)>Math.abs(y)?(x>0?'right':'left'):(y>0?'down':'up'))});
-document.addEventListener('visibilitychange',()=>{if(document.hidden&&state==='running')pause()});
-reset();
+addEventListener('keydown',e=>{const k=e.key.toLowerCase();if(KEYS[k]){e.preventDefault();turn(KEYS[k])}else if(k===' '){e.preventDefault();if(auto||over)play();else{paused=!paused;$('status').textContent=paused?'Paused':'Playing'}}});
+let p0;
+c.addEventListener('pointerdown',e=>p0=[e.clientX,e.clientY]);
+c.addEventListener('pointerup',e=>{if(!p0)return;const x=e.clientX-p0[0],y=e.clientY-p0[1];if(Math.max(Math.abs(x),Math.abs(y))>20)turn(Math.abs(x)>Math.abs(y)?(x>0?'right':'left'):(y>0?'down':'up'));else if(auto||over)play()});
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&!auto&&!over){paused=true;$('status').textContent='Paused'}});
+reset();requestAnimationFrame(t=>{last=t;requestAnimationFrame(frame)});
 </script>
 </body>
 </html>
