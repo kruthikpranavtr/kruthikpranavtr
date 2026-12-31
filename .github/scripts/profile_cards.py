@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
-"""Generates two self-hosted profile cards from LIVE GitHub data (no third-party image service):
+"""Generates self-hosted profile cards from LIVE GitHub data (no third-party image service):
 
   dist/activity-graph.svg   daily contribution activity, last 60 days
   dist/trophies.svg         trophy cards computed from real account numbers
+  dist/stats.svg            account totals
+  dist/languages.svg        most used languages in public, non-fork repositories
 
 Run by .github/workflows/snake.yml with GITHUB_TOKEN. Only the standard library is used.
 `python profile_cards.py --demo` renders sample data for a local look-and-feel check.
@@ -31,7 +33,7 @@ query($login: String!) {
     issues { totalCount }
     repositories(ownerAffiliations: OWNER, isFork: false, privacy: PUBLIC, first: 100) {
       totalCount
-      nodes { stargazerCount }
+      nodes { stargazerCount languages(first: 10, orderBy: {field: SIZE, direction: DESC}) { edges { size node { name } } } }
     }
     contributionsCollection {
       totalCommitContributions
@@ -72,7 +74,8 @@ def demo_data():
         "followers": {"totalCount": 7},
         "pullRequests": {"totalCount": 12},
         "issues": {"totalCount": 3},
-        "repositories": {"totalCount": 14, "nodes": [{"stargazerCount": 4}, {"stargazerCount": 2}]},
+        "repositories": {"totalCount": 14, "nodes": [{"stargazerCount": 4, "languages": {"edges": [{"size": 500, "node": {"name": "JavaScript"}}, {"size": 300, "node": {"name": "Python"}}]}},
+                                                  {"stargazerCount": 2, "languages": {"edges": [{"size": 120, "node": {"name": "HTML"}}, {"size": 80, "node": {"name": "Rust"}}]}}]},
         "contributionsCollection": {
             "totalCommitContributions": 140,
             "contributionCalendar": {"totalContributions": sum(d["contributionCount"] for d in days),
@@ -182,10 +185,48 @@ def trophies_svg(user):
     return wrap(W, H, body, f"GitHub trophies of {LOGIN}")
 
 
+def stats_svg(user):
+    col = user["contributionsCollection"]
+    rows = [
+        ("Total stars", sum(n["stargazerCount"] for n in user["repositories"]["nodes"])),
+        ("Commits (last year)", col["totalCommitContributions"]),
+        ("Contributions (last year)", col["contributionCalendar"]["totalContributions"]),
+        ("Pull requests", user["pullRequests"]["totalCount"]),
+        ("Issues", user["issues"]["totalCount"]),
+        ("Public repositories", user["repositories"]["totalCount"]),
+    ]
+    body = text("GitHub stats", 30, 46, 22, OR, "bold")
+    for i, (label, value) in enumerate(rows):
+        y = 90 + i * 34
+        body += (f'<rect x="30" y="{y - 10}" width="8" height="8" fill="{OR}"/>'
+                 + text(label, 52, y, 17, GREY) + text(value, 590, y, 17, TXT, "bold", "end"))
+    return wrap(620, 300, body, f"GitHub stats of {LOGIN}")
+
+
+def languages_svg(user, top=6):
+    totals = {}
+    for repo in user["repositories"]["nodes"]:
+        for edge in repo["languages"]["edges"]:
+            name = edge["node"]["name"]
+            totals[name] = totals.get(name, 0) + edge["size"]
+    langs = sorted(totals.items(), key=lambda kv: -kv[1])[:top]
+    whole = sum(size for _, size in langs) or 1
+    body = text("Most used languages", 30, 46, 22, OR, "bold")
+    for i, (name, size) in enumerate(langs):
+        y = 86 + i * 34
+        share = size / whole
+        body += (text(name, 30, y, 16, TXT)
+                 + f'<rect x="200" y="{y - 11}" width="310" height="10" rx="5" fill="{BORDER}"/>'
+                 + f'<rect x="200" y="{y - 11}" width="{max(310 * share, 4):.1f}" height="10" rx="5" fill="{OR}"/>'
+                 + text(f"{share * 100:.1f}%", 590, y, 15, GREY, anchor="end"))
+    return wrap(620, 300, body, f"Most used languages of {LOGIN}")
+
+
 def main():
     user = demo_data() if "--demo" in sys.argv else fetch()
     os.makedirs(OUT, exist_ok=True)
-    for name, content in (("activity-graph.svg", activity_svg(user)), ("trophies.svg", trophies_svg(user))):
+    for name, content in (("activity-graph.svg", activity_svg(user)), ("trophies.svg", trophies_svg(user)),
+                          ("stats.svg", stats_svg(user)), ("languages.svg", languages_svg(user))):
         with open(os.path.join(OUT, name), "w", encoding="utf-8") as f:
             f.write(content)
         print("wrote", os.path.join(OUT, name))
