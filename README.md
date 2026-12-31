@@ -88,4 +88,14 @@
 
 <br/>
 
+<p align="center">
+  <a href="https://kruthikpranavtr.github.io/kruthikpranavtr/">
+    <img src="https://raw.githubusercontent.com/kruthikpranavtr/kruthikpranavtr/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Snake eating my contribution graph - click to play Snake"/>
+  </a>
+  <br/>
+  <a href="https://kruthikpranavtr.github.io/kruthikpranavtr/"><b>&#127918; Click to play the Snake game</b></a>
+</p>
+
+<br/>
+
 <img src="./.github/readme/blue/footer.svg" width="100%" alt="Dream big. Build smart. Keep learning."/>
