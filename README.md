@@ -40,12 +40,15 @@
 <img src="./.github/readme/h-projects.svg" width="100%" alt="ls ~/projects"/>
 
 <p align="center">
-  <img src="./.github/readme/p-arise.svg" width="49%" alt="ARISE AI - personal desktop AI assistant. Rust, Tauri 2, React, voice interaction, system monitoring and automation."/>
-  <a href="https://github.com/kruthikpranavtr/MOAS_NEW"><img src="./.github/readme/p-moas.svg" width="49%" alt="MOAS - Intelligent Machine Learning-Based Recruitment and Job Recommendation System."/></a>
+  <img src="./.github/readme/p-arise.svg" width="49%" alt="ARISE AI - personal desktop AI assistant built with Rust, Tauri 2 and React."/>
+  <a href="https://github.com/kruthikpranavtr/MOAS_NEW"><img src="./.github/readme/p-moas.svg" width="49%" alt="MOAS - machine learning based recruitment and job recommendation system."/></a>
+  <a href="https://github.com/kruthikpranavtr/leo-ai"><img src="./.github/readme/p-leo.svg" width="49%" alt="LEO AI - AI voice and text assistant powered by the Gemini API."/></a>
   <a href="https://github.com/kruthikpranavtr/DRAFT_AI_CLUB_WEBSITE"><img src="./.github/readme/p-aiclub.svg" width="49%" alt="AI CLUB - AI Club management platform with database integration."/></a>
-  <img src="./.github/readme/p-kural.svg" width="49%" alt="NAMMA KURAL - AI-focused language and communication project."/>
-  <img src="./.github/readme/p-nexora.svg" width="49%" alt="NEXORA - additional software project exploration."/>
-  <img src="./.github/readme/p-ridesphere.svg" width="49%" alt="RIDESPHERE - additional software project exploration."/>
+  <img src="./.github/readme/p-kural.svg" width="49%" alt="NAMMA KURAL - AI-based smart public grievance management system."/>
+  <a href="https://github.com/kruthikpranavtr/nexora"><img src="./.github/readme/p-nexora.svg" width="49%" alt="NEXORA - student learning and coding platform with quizzes, mock tests and a RAG tutor."/></a>
+  <a href="https://github.com/kruthikpranavtr/ridesphere"><img src="./.github/readme/p-ridesphere.svg" width="49%" alt="RIDESPHERE - ride-sharing platform."/></a>
+  <a href="https://github.com/kruthikpranavtr/ipl-auction-simulator"><img src="./.github/readme/p-ipl.svg" width="49%" alt="IPL Auction Simulator - real-time cricket player auction game."/></a>
+  <a href="https://github.com/kruthikpranavtr/Automated-answer-script-evaluation/tree/complete-evaluation"><img src="./.github/readme/p-answers.svg" width="49%" alt="Automated Answer Script Evaluation - OCR based marking suggestions."/></a>
 </p>
 
 <br/>
@@ -68,9 +71,9 @@
 <img src="./.github/readme/h-stats.svg" width="100%" alt="git stats --live"/>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=kruthikpranavtr&show_icons=true&hide_border=false&border_color=2b1608&bg_color=0e0e0f&title_color=ff6a00&text_color=f2f2f2&icon_color=ff6a00&ring_color=ff3d00&rank_icon=github&border_radius=14" width="49%" alt="GitHub stats for kruthikpranavtr"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kruthikpranavtr&layout=compact&langs_count=8&hide_border=false&border_color=2b1608&bg_color=0e0e0f&title_color=ff6a00&text_color=f2f2f2&border_radius=14" width="49%" alt="Most used languages of kruthikpranavtr"/>
-  <img src="https://streak-stats.demolab.com/?user=kruthikpranavtr&background=0E0E0F&border=2B1608&stroke=2B1608&ring=FF6A00&fire=FF3D00&currStreakNum=FFFFFF&currStreakLabel=FF6A00&sideNums=FFFFFF&sideLabels=9A9A9A&dates=9A9A9A&border_radius=14" width="75%" alt="Contribution streak of kruthikpranavtr"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=kruthikpranavtr&show_icons=true&hide_border=false&border_color=08182b&bg_color=0e0e0f&title_color=2f8cff&text_color=f2f2f2&icon_color=2f8cff&ring_color=1f5fff&rank_icon=github&border_radius=14" width="49%" alt="GitHub stats for kruthikpranavtr"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kruthikpranavtr&layout=compact&langs_count=8&hide_border=false&border_color=08182b&bg_color=0e0e0f&title_color=2f8cff&text_color=f2f2f2&border_radius=14" width="49%" alt="Most used languages of kruthikpranavtr"/>
+  <img src="https://streak-stats.demolab.com/?user=kruthikpranavtr&background=0E0E0F&border=08182b&stroke=08182b&ring=2f8cff&fire=1f5fff&currStreakNum=FFFFFF&currStreakLabel=2f8cff&sideNums=FFFFFF&sideLabels=9A9A9A&dates=9A9A9A&border_radius=14" width="75%" alt="Contribution streak of kruthikpranavtr"/>
 </p>
 
 <br/>
@@ -80,7 +83,7 @@
 <img src="./.github/readme/h-activity.svg" width="100%" alt="git log --graph --activity"/>
 
 <p align="center">
-  <img src="https://ghchart.rshah.org/ff6a00/kruthikpranavtr" width="100%" alt="Contribution heatmap of kruthikpranavtr"/>
+  <img src="https://ghchart.rshah.org/2f8cff/kruthikpranavtr" width="100%" alt="Contribution heatmap of kruthikpranavtr"/>
 </p>
 
 <br/>

@@ -17,8 +17,8 @@ from xml.sax.saxutils import escape
 LOGIN = os.environ.get("PROFILE_LOGIN", "kruthikpranavtr")
 OUT = os.environ.get("OUT_DIR", "dist")
 
-BG, PANEL, BORDER = "#070707", "#0e0e0f", "#2b1608"
-OR, OR2, OR3, RED = "#ff6a00", "#ff8c1a", "#ffb347", "#c4130f"
+BG, PANEL, BORDER = "#070707", "#0e0e0f", "#08182b"
+OR, OR2, OR3, RED = "#2f8cff", "#58a6ff", "#8cc8ff", "#0f60c4"
 TXT, GREY, DIM = "#f2f2f2", "#9a9a9a", "#5a5a5a"
 FONT = "'JetBrains Mono','Fira Code','SF Mono',Consolas,'DejaVu Sans Mono','Courier New',monospace"
 
@@ -141,7 +141,7 @@ def activity_svg(user, days_shown=60):
 
 
 RANKS = ["-", "C", "B", "A", "AA", "S"]
-RANK_COLORS = [DIM, "#b34700", "#e65c00", OR, OR2, OR3]
+RANK_COLORS = [DIM, "#0051b3", "#0067e6", OR, OR2, OR3]
 TROPHY = ["########", "#.####.#", "#.####.#", ".######.", "..####..", "...##...", "..####..", ".######."]
 
 

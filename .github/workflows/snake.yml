@@ -37,14 +37,14 @@ jobs:
 
       # Builds the snake from the contribution graph of kruthikpranavtr.
       # The dark file keeps the name the README already points to,
-      # recoloured to the orange / deep-red theme.
+      # recoloured to the blue theme.
       - name: Generate snake SVGs
         uses: Platane/snk@v3
         with:
           github_user_name: kruthikpranavtr
           outputs: |
             dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?color_snake=#e11d0f&color_dots=#161616,#4a1f0a,#8f3a0b,#d4540f,#ff7a1a
+            dist/github-contribution-grid-snake-dark.svg?color_snake=#0f6de1&color_dots=#161616,#0a274a,#0b468f,#0f68d4,#1a81ff
 
       # Publishes everything in dist/ to the `output` branch (the README loads it from there).
       - name: Push to output branch
