@@ -90,7 +90,7 @@
 
 <p align="center">
   <a href="https://kruthikpranavtr.github.io/kruthikpranavtr/">
-    <img src="./.github/readme/blue/snake-dots.svg" width="100%" alt="Animated dot snake - click to play"/>
+    <img src="./.github/readme/blue/snake-dots-v2.svg" width="714" alt="Animated dot snake - click to play"/>
   </a>
   <br/>
   <a href="https://kruthikpranavtr.github.io/kruthikpranavtr/"><b>&#127918; Click to play the Snake game</b></a>
